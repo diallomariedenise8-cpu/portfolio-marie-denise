@@ -1,0 +1,77 @@
+Portfolio professionnel — Marie Denise
+Présentation du projet
+Ce projet consiste à concevoir et développer un portfolio professionnel personnel afin de présenter mon parcours, mes compétences, mes expériences et mes réalisations dans les domaines du numérique et de la communication.
+Le portfolio disposera également d'un espace administrateur privé permettant de modifier les contenus du site sans intervenir directement dans le code.
+Objectifs
+•	Présenter mon profil professionnel.
+•	Valoriser mes compétences numériques et créatives.
+•	Mettre en avant mes projets et réalisations.
+•	Faciliter les prises de contact professionnelles.
+•	Permettre le téléchargement de mon CV.
+•	Administrer facilement les contenus du site.
+Profil professionnel
+Mon parcours s'articule autour de plusieurs domaines :
+•	Référent digital.
+•	Communication digitale.
+•	Community management.
+•	Création de contenu.
+•	Audiovisuel.
+•	UX/UI Design.
+•	Gestion de projets numériques.
+Projets à valoriser
+Les projets prévus dans le portfolio sont :
+1.	JOJ Dakar 2026.
+2.	TOK TOK.
+3.	Desmos Digital.
+4.	Réalisations audiovisuelles.
+5.	Réalisations UX/UI Design.
+Chaque projet sera présenté avec son contexte, ses objectifs, mon rôle, les outils utilisés et les réalisations correspondantes.
+Fonctionnalités du portfolio
+Site public
+•	Accueil.
+•	À propos.
+•	Compétences.
+•	Projets.
+•	Expériences et formations.
+•	Contact.
+•	Téléchargement du CV.
+Espace administrateur
+•	Authentification sécurisée.
+•	Gestion du profil.
+•	Gestion des projets.
+•	Gestion des compétences.
+•	Gestion des expériences et formations.
+•	Gestion des images.
+•	Gestion du CV.
+•	Gestion des messages.
+•	Paramètres de l'identité visuelle.
+Technologies envisagées
+Technologie	Utilisation
+Next.js	Développement du site
+React	Interface utilisateur
+TypeScript	Typage et fiabilité
+Tailwind CSS	Mise en forme
+Supabase	Base de données, authentification et stockage
+Git	Versionnement
+GitHub	Hébergement du code
+Vercel	Déploiement
+Identité visuelle
+Le portfolio adoptera une direction artistique élégante, premium et épurée.
+Couleurs principales :
+•	Bleu royal : #26348B
+•	Rose poudré : #E19CA7
+•	Blanc : #FFFFFF
+Les règles détaillées sont définies dans le fichier REGLES_DESIGN.md.
+Documentation du projet
+Les documents de référence sont :
+•	REGLES_DESIGN.md : identité visuelle.
+•	REGLES_PROJET.md : cahier des charges fonctionnel et technique.
+•	README.md : présentation générale du projet.
+•	JOURNAL_PROMPTS.md : historique des prompts utilisés pendant le développement.
+Déploiement
+Le portfolio sera déployé sur Vercel et connecté à Supabase.
+L'adresse publique sera ajoutée après le déploiement.
+Statut
+Projet en cours de conception et de développement.
+Les fonctionnalités seront réalisées progressivement et testées avant la mise en production.
+

@@ -1,0 +1,59 @@
+JOURNAL DES PROMPTS – PORTFOLIO MARIE DENISE DIALLO
+1. Présentation
+Ce document permet de conserver une trace des échanges avec l'intelligence artificielle pendant la conception et le développement de mon portfolio professionnel.
+Il sert à documenter les prompts utilisés, les résultats obtenus, les corrections effectuées et les décisions prises tout au long du projet.
+2. Objectifs du journal
+•	Garder un historique des prompts utilisés.
+•	Suivre les différentes étapes du développement.
+•	Justifier les choix techniques et graphiques.
+•	Identifier les erreurs et leurs corrections.
+•	Améliorer progressivement les résultats générés par l'IA.
+•	Faciliter la présentation et l'évaluation du projet.
+3. Historique des prompts
+Prompt 01 – Cadrage du projet
+Objectif : Définir les besoins, les objectifs et les fonctionnalités du portfolio.
+Prompt utilisé :
+Agis comme un expert en conception de produits numériques et aide-moi à définir le cadrage complet de mon portfolio professionnel. Identifie les objectifs, les utilisateurs cibles, les besoins, les fonctionnalités et l'arborescence du site.
+Résultat attendu :
+Un document de cadrage structuré présentant la vision globale du portfolio.
+Statut : Réalisé.
+ 
+Prompt 02 – Définition de l'identité visuelle
+Objectif : Définir une direction artistique cohérente avec mon logo personnel.
+Prompt utilisé :
+Agis comme un directeur artistique spécialisé dans le design web. À partir de mon logo personnel, propose une identité visuelle élégante, premium et épurée. Définis une palette de couleurs, des typographies, des règles d'espacement, des composants et des principes d'accessibilité.
+Résultat attendu :
+Un document REGLES_DESIGN.md complet.
+Statut : Réalisé.
+ 
+Prompt 03 – Définition des règles techniques et fonctionnelles
+Objectif : Définir l'architecture et les exigences du projet.
+Prompt utilisé :
+Agis comme un architecte logiciel senior. Rédige les règles techniques et fonctionnelles de mon portfolio réalisé avec Next.js, React, TypeScript, Tailwind CSS et Supabase. Prévois un site public et un espace Admin sécurisé permettant de modifier les contenus.
+Résultat attendu :
+Un document REGLES_PROJET.md détaillé.
+Statut : Réalisé.
+ 
+Prompt 04 – Documentation générale
+Objectif : Présenter le projet et ses technologies.
+Prompt utilisé :
+Aide-moi à rédiger un fichier README.md professionnel qui présente mon portfolio, ses objectifs, ses fonctionnalités, son identité visuelle, ses technologies et ses étapes de déploiement.
+Résultat attendu :
+Un fichier README.md clair et structuré.
+Statut : Réalisé.
+ 
+4. Suivi des prochaines étapes
+Les prochains prompts seront ajoutés au fur et à mesure du développement :
+•	Préparation de l'environnement de développement.
+•	Initialisation du projet Next.js.
+•	Mise en place de l'architecture des dossiers.
+•	Création de l'interface publique.
+•	Création de l'espace Admin.
+•	Connexion à Supabase.
+•	Mise en place de l'authentification et des règles RLS.
+•	Gestion des projets et des contenus.
+•	Tests et corrections.
+•	Déploiement sur Vercel.
+5. Bilan
+Ce journal sera mis à jour pendant toute la réalisation du portfolio afin de conserver une documentation claire, organisée et transparente du travail effectué avec l'aide de l'intelligence artificielle.
+

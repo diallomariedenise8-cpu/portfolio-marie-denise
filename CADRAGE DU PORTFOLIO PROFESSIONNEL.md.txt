@@ -1,0 +1,31 @@
+CADRAGE DU PORTFOLIO PROFESSIONNEL
+1. Présentation du projet
+Créer un portfolio professionnel en ligne permettant de présenter mon profil, mes compétences, mes expériences, mes formations et mes projets dans le domaine du digital.
+Le site disposera d'un espace Admin sécurisé permettant de modifier tous les contenus sans toucher au code.
+2. Public cible
+•	Les recruteurs et responsables RH
+•	Les entreprises et agences de communication
+•	Les clients potentiels
+•	Les professionnels du digital
+3. Objectif du portfolio
+Présenter mon profil professionnel, valoriser mes compétences et faciliter mes opportunités de stage, d'emploi et de collaboration.
+4. Message à comprendre en 30 secondes
+Je suis une référente digitale en formation, spécialisée dans la communication digitale. Je développe des compétences en création de contenu, gestion de projets numériques et conception d'interfaces.
+Je souhaite contribuer à des projets digitaux créatifs et professionnels.
+5. Mes trois projets à mettre en avant
+1.	JOJ Dakar 2026 – ton expérience dans le cadre des Jeux Olympiques de la Jeunesse.
+2.	TOK TOK – ton projet réalisé.
+3.	Desmos Digital – ton projet de communication digitale.
+4.	Projet audiovisuel – réalisation et production audiovisuelle.
+5.	Projet UX/UI Design – conception d’interfaces et expérience utilisateur.
+6. Sections du portfolio
+•	Accueil
+•	À propos
+•	Compétences
+•	Projets
+•	Expériences et formations
+•	Contact
+•	CV
+7. Résultat attendu
+Un portfolio moderne, professionnel, responsive, accessible en ligne sur Vercel et entièrement modifiable depuis un espace Admin sécurisé.
+
